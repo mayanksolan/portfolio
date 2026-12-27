@@ -2,475 +2,244 @@
 import Layout from "../layouts/Layout.astro";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const email = "mayanksolan@gmail.com";
 
 const products = [
   {
     name: "Clutchwork",
+    short: "For adult fans of building bricks",
     text: "An app for adult fans of building bricks to photograph their builds day by day, track their sets, find each other on a map and chat.",
-    tech: ["React", "TypeScript", "Supabase", "Cloudflare"],
+    tech: "React, TypeScript, Supabase, Cloudflare",
     image: "clutchwork-preview.jpg",
     alt: "Clutchwork home page with a colourful brick house",
     href: "https://clutchwork.app",
-    link: "Visit Clutchwork ↗",
+    link: "Visit Clutchwork",
+    place: "col-span-2 lg:col-span-5 lg:col-start-1 lg:row-start-1",
+    shape: "h-44 sm:h-72 lg:h-40 lg:*:object-[0_42%]",
   },
   {
     name: "Pinhitch",
+    short: "Neighbourhood problems and meetups",
     text: "A neighbourhood map where people share local problems, interests and meetups, with live updates.",
-    tech: ["React", "TypeScript", "Astro", "Supabase", "PostGIS", "MapLibre"],
-    image: "pinhitch-preview.png",
+    tech: "React, TypeScript, Astro, Supabase, PostGIS, MapLibre",
+    image: "pinhitch-preview.jpg",
     alt: "Pinhitch map of a neighbourhood",
     href: `${base}/work/pinhitch`,
-    link: "View case study →",
-  },
-  {
-    name: "ReflectMe",
-    text: "A feedback and reflection platform that helps people collect meaningful feedback and turn it into actionable insights.",
-    tech: ["React", "Supabase", "PostgreSQL", "Groq", "Resend"],
-    image: "reflectme-preview.png",
-    alt: "ReflectMe feedback and reflection platform",
-    href: `${base}/work/reflectme`,
-    link: "View case study →",
+    link: "Read the case study",
+    place: "lg:col-span-4 lg:col-start-6 lg:row-span-2 lg:row-start-1",
+    shape: "h-28 sm:h-56 lg:h-auto lg:flex-1",
   },
   {
     name: "Next Meal",
+    short: "Helps a family decide what to cook",
     text: "An app that keeps a family's dishes and meals on every phone and suggests what to cook next. It works by touch and by voice, in English, Hindi and Hinglish.",
-    tech: ["React", "Firebase"],
+    tech: "React, Firebase",
     image: "next-meal-preview.jpg",
-    alt: "Next Meal on a phone",
-    phone: true,
+    alt: "Next Meal on a phone, suggesting dishes for tomorrow",
     href: "https://mayanksolan.github.io/next-meal/",
-    link: "Visit Next Meal ↗",
+    link: "Visit Next Meal",
+    place: "row-span-2 lg:col-span-3 lg:col-start-10 lg:row-start-1",
+    shape: "min-h-0 flex-1",
   },
-];
+  {
+    name: "ReflectMe",
+    short: "Honest feedback from people who know you",
+    text: "A feedback and reflection platform that helps people collect meaningful feedback and turn it into actionable insights.",
+    tech: "React, Supabase, PostgreSQL, Groq, Resend",
+    image: "reflectme-preview.png",
+    alt: "ReflectMe feedback and reflection dashboard",
+    href: `${base}/work/reflectme`,
+    link: "Read the case study",
+    place: "lg:col-span-5 lg:col-start-1 lg:row-start-2",
+    shape: "h-28 sm:h-56 lg:h-40",
+  },
+].map((product) => ({
+  ...product,
+  target: product.href.startsWith("https://") ? { target: "_blank", rel: "noreferrer" } : {},
+}));
 
 const jobs = [
-  ["Hatica", "Software Engineer", "2022 — 2026"],
-  ["GiveIndia", "Frontend Developer", "2020 — 2022"],
-  ["Accenture", "Senior ETL Developer, then Team Lead", "2014 — 2019"],
-  ["Birlasoft", "Senior ETL Developer", "2011 — 2014"],
-  ["Wipro", "ETL Developer", "2009 — 2011"],
+  {
+    company: "Hatica",
+    role: "Software Engineer",
+    years: "2022 to 2026",
+    text: "Built dashboards showing companies how their engineering teams were doing, from GitHub data.",
+  },
+  {
+    company: "GiveIndia",
+    role: "Frontend Developer",
+    years: "2020 to 2022",
+    text: "Built a template that launched 50+ COVID relief sites.",
+  },
+  {
+    company: "Accenture",
+    role: "Senior ETL Developer, then Team Lead",
+    years: "2014 to 2019",
+    text: "Led up to 15 developers and handled technical discussions with US clients.",
+  },
+  {
+    company: "Birlasoft",
+    role: "Senior ETL Developer",
+    years: "2011 to 2014",
+    text: "Developed ETL and data transformation processes as a senior developer.",
+  },
+  {
+    company: "Wipro",
+    role: "ETL Developer",
+    years: "2009 to 2011",
+    text: "Developed ETL processes in Informatica, across several databases, for a US client.",
+  },
 ];
 ---
 
-<Layout title="Mayank Solan — Senior Product Engineer">
-  <div class="min-h-[78vh]">
-    <!-- Navigation -->
-    <header class="fixed inset-x-0 top-0 z-50 border-b bg-(--border) backdrop-blur-md">
-      <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 lg:px-8">
-        <a
-          href={import.meta.env.BASE_URL}
-          class="text-sm font-semibold tracking-tight text-(--foreground)"
-        >
-          Mayank Solan
-        </a>
+<Layout title="Mayank Solan, Senior Product Engineer">
+  <main>
+    <section class="mx-auto max-w-7xl px-5 pt-5 sm:px-8 lg:pt-6">
+      <h1
+        class="text-[2.05rem] font-bold leading-[1.06] tracking-[-0.02em] sm:text-5xl xl:text-[3.4rem]"
+      >
+        I build data-heavy web apps, from the database to the screen.
+      </h1>
 
-        <div class="hidden items-center gap-8 text-sm text-(--muted) sm:flex">
-          <a class="transition-colors hover:text-(--foreground)" href="#work"> Work </a>
-          <a class="transition-colors hover:text-(--foreground)" href="#about"> About </a>
-          <a class="transition-colors hover:text-(--foreground)" href="#contact"> Contact </a>
-        </div>
+      <div class="mt-5 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+        <p class="text-lg leading-relaxed text-(--muted)">
+          Senior product engineer, available for remote contract, freelance and full-time work.
+        </p>
 
-        <a
-          href="#contact"
-          class="rounded-full border bg-(--border) px-4 py-2 text-xs font-semibold transition-colors hover:bg-(--sage-soft)"
-        >
-          Let's talk
-        </a>
-      </nav>
-    </header>
-
-    <!-- Hero -->
-    <main>
-      <section class="mx-auto flex min-h-screen max-w-6xl items-center px-6 pb-20 pt-32 lg:px-8">
-        <div class="w-full">
-          <div
-            class="mb-8 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-(--muted)"
+        <div class="flex shrink-0 flex-wrap items-center gap-x-6 gap-y-3">
+          <a
+            href={`mailto:${email}`}
+            class="inline-flex min-h-12 items-center rounded-lg bg-(--accent) px-6 font-bold text-(--on-accent) transition-colors hover:bg-[#ffe68a]"
           >
-            <span class="h-2 w-2 rounded-full bg-(--sage)"></span>
-            Senior Product Engineer
-          </div>
-
-          <h1
-            class="max-w-5xl text-5xl font-medium leading-[1.02] tracking-[-0.045em] sm:text-6xl lg:text-8xl"
+            Email me
+          </a>
+          <a
+            href={`${base}/resume.pdf`}
+            download="Mayank-Solan-Resume.pdf"
+            class="inline-flex min-h-12 items-center font-semibold underline decoration-(--link) decoration-2 underline-offset-4 hover:text-(--link)"
           >
-            I build web products
-            <br />
-            <span class="font-display font-normal italic text-(--sage)">
-              from idea to production.
-            </span>
-          </h1>
-
-          <div
-            class="mt-10 flex flex-col justify-between gap-8 border-t bg-(--border) pt-8 sm:flex-row sm:items-end px-6 py-4 sm:px-8 sm:py-5"
-          >
-            <p class="max-w-xl text-base leading-7 text-(--muted) sm:text-lg">
-              Six years building React apps and dashboards, after ten in data warehousing, ETL and
-              SQL. Available for remote contract, freelance and full-time work.
-            </p>
-
-            <div class="flex shrink-0 flex-wrap gap-3">
-              <a
-                href="#work"
-                class="rounded-full bg-(--foreground) px-6 py-3 text-sm font-semibold text-(--background) transition-transform hover:-translate-y-0.5"
-              >
-                View my work →
-              </a>
-
-              <a
-                href={`${base}/resume.pdf`}
-                download="Mayank-Solan-Resume.pdf"
-                class="rounded-full border bg-(--border) px-6 py-3 text-sm font-semibold transition-colors hover:bg-(--sage-soft)"
-              >
-                Download resume
-              </a>
-
-              <a
-                href="#contact"
-                class="rounded-full border bg-(--border) px-6 py-3 text-sm font-semibold transition-colors hover:bg-(--sage-soft)"
-              >
-                Get in touch
-              </a>
-            </div>
-          </div>
+            Download resume
+          </a>
         </div>
-      </section>
+      </div>
 
-      <!-- Proof -->
-      <section class="border-y bg-(--border)">
-        <div class="mx-auto grid max-w-6xl grid-cols-2 px-6 lg:grid-cols-4 lg:px-8">
-          <div class="border-r bg-(--border) py-8 pr-6">
-            <p class="text-3xl font-semibold tracking-tight">6</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Years frontend</p>
-          </div>
+      <div
+        id="work"
+        class="mt-6 grid scroll-mt-6 grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-12 lg:gap-x-6"
+      >
+        {
+          products.map((product) => (
+            <a
+              href={product.href}
+              {...product.target}
+              class:list={["group flex flex-col rounded-xl", product.place]}
+            >
+              <span
+                class:list={[
+                  "relative block overflow-hidden rounded-xl bg-(--surface) shadow-[0_14px_34px_rgba(4,10,30,0.45)] light:shadow-[0_10px_28px_rgba(20,36,77,0.18)]",
+                  product.shape,
+                ]}
+              >
+                <img
+                  src={`${base}/images/${product.image}`}
+                  alt={product.alt}
+                  class="absolute inset-0 size-full object-cover object-left-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                />
+              </span>
+              <span class="mt-3 block text-lg font-bold leading-snug group-hover:text-(--link)">
+                {product.name}
+              </span>
+              <span class="block leading-snug text-(--muted)">{product.short}</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
 
-          <div class="border-r-0 py-8 pl-6 lg:border-r lg:pl-6">
-            <p class="text-3xl font-semibold tracking-tight">16+</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Years engineering</p>
-          </div>
+    <section class="mx-auto mt-24 max-w-7xl px-5 sm:px-8 lg:mt-28">
+      <h2 class="text-3xl font-bold tracking-[-0.02em] sm:text-4xl">
+        Products I designed, built and launched
+      </h2>
 
-          <div class="hidden border-r bg-(--border) py-8 pl-6 lg:block">
-            <p class="text-3xl font-semibold tracking-tight">4</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">
-              Independent products
-            </p>
-          </div>
+      <ul class="mt-8 divide-y divide-(--border) border-y border-(--border)">
+        {
+          products.map((product) => (
+            <li class="grid gap-x-6 gap-y-2 py-6 lg:grid-cols-12 lg:items-baseline">
+              <h3 class="text-xl font-bold lg:col-span-2">{product.name}</h3>
+              <p class="max-w-[60ch] text-lg leading-relaxed lg:col-span-5">{product.text}</p>
+              <p class="text-(--muted) lg:col-span-3">{product.tech}</p>
+              <a
+                href={product.href}
+                {...product.target}
+                aria-label={`${product.link}: ${product.name}`}
+                class="flex min-h-11 w-fit items-center font-semibold text-(--link) underline-offset-4 hover:underline lg:col-span-2 lg:min-h-0 lg:justify-self-end"
+              >
+                {product.link}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
 
-          <div class="hidden py-8 pl-6 lg:block">
-            <p class="text-3xl font-semibold tracking-tight">10</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Years in data</p>
-          </div>
-        </div>
-      </section>
+    <section id="experience" class="mx-auto mt-24 max-w-7xl scroll-mt-6 px-5 sm:px-8 lg:mt-32">
+      <h2 class="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">Experience</h2>
 
-      <!-- Work -->
-      <section id="work" class="scroll-mt-24 mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-24">
-        <div class="mb-16">
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--terracotta)">
-            Selected work
-          </p>
+      <ol class="mt-8 divide-y divide-(--border) border-y border-(--border)">
+        {
+          jobs.map((job) => (
+            <li class="grid gap-x-6 gap-y-1 py-6 lg:grid-cols-12 lg:items-baseline">
+              <p class="tabular-nums text-(--muted) lg:col-span-2">{job.years}</p>
+              <div class="lg:col-span-4">
+                <h3 class="text-xl font-semibold">{job.company}</h3>
+                <p class="text-(--muted)">{job.role}</p>
+              </div>
+              <p class="mt-1 max-w-[60ch] text-lg leading-relaxed lg:col-span-6">{job.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
 
+    <section
+      id="about"
+      class="mx-auto mt-24 grid max-w-7xl scroll-mt-6 gap-x-6 gap-y-6 px-5 sm:px-8 lg:mt-32 lg:grid-cols-12"
+    >
+      <h2 class="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl lg:col-span-4">About</h2>
+
+      <div class="lg:col-span-8">
+        <p class="max-w-[42ch] text-2xl leading-snug tracking-[-0.015em] sm:text-3xl">
+          I spent ten years in data warehousing before moving to React, so I can work on both the
+          data and the screens people use.
+        </p>
+        <p class="mt-6 max-w-[62ch] text-lg leading-relaxed text-(--muted)">
+          I enjoy building products independently, figuring out the architecture, and taking an idea
+          all the way to production. I work mostly with React, TypeScript, GraphQL, SQL and ETL.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="mt-24 bg-(--accent) text-(--on-accent) lg:mt-32">
+      <div
+        class="mx-auto flex max-w-7xl flex-col gap-8 px-5 py-16 sm:px-8 lg:flex-row lg:items-end lg:justify-between lg:py-24"
+      >
+        <div>
           <h2
-            class="mt-4 max-w-2xl text-4xl font-medium leading-tight tracking-[-0.035em] sm:text-5xl"
+            class="max-w-[18ch] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] sm:text-5xl"
           >
-            Things I've built
-            <span class="font-display font-normal italic"> from scratch.</span>
+            Need a senior engineer?
           </h2>
+          <p class="mt-5 text-lg">
+            I'm available for contract, freelance and full-time work. I work remotely.
+          </p>
         </div>
-
-        <div class="grid gap-8">
-          {
-            products.map((product, i) => {
-              const flip = i % 2 === 1;
-              const external = product.href.startsWith("https://");
-              return (
-                <article
-                  class:list={[
-                    "relative overflow-hidden rounded-3xl transition-transform duration-500 focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-(--foreground) hover:-translate-y-1",
-                    flip ? "bg-(--terracotta-soft)" : "bg-(--sage-soft)",
-                  ]}
-                >
-                  <div class="grid lg:grid-cols-2">
-                    <div
-                      class:list={[
-                        "flex flex-col justify-between p-8 sm:p-12 lg:p-16",
-                        flip && "lg:order-2",
-                      ]}
-                    >
-                      <div>
-                        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--muted)">
-                          0{i + 1} / Product
-                        </p>
-                        <h3 class="mt-6 text-4xl font-semibold tracking-[-0.03em]">
-                          {product.name}
-                        </h3>
-                        <p class="mt-5 max-w-lg text-base leading-7 text-(--muted)">
-                          {product.text}
-                        </p>
-                      </div>
-
-                      <div class="mt-12">
-                        <div class="flex flex-wrap gap-2">
-                          {product.tech.map((tech) => (
-                            <span class="rounded-full bg-white/60 px-3 py-1.5 text-xs font-medium">
-                              {tech}
-                            </span>
-                          ))}
-                        </div>
-                        <a
-                          href={product.href}
-                          target={external ? "_blank" : undefined}
-                          rel={external ? "noreferrer" : undefined}
-                          class:list={[
-                            "mt-8 inline-flex text-sm font-semibold underline decoration-2 underline-offset-4 outline-none after:absolute after:inset-0",
-                            flip ? "decoration-(--terracotta)" : "decoration-(--sage)",
-                          ]}
-                        >
-                          {product.link}
-                        </a>
-                      </div>
-                    </div>
-
-                    <div
-                      class:list={[
-                        "flex items-center justify-center p-8 lg:min-h-105",
-                        flip ? "bg-(--sage-soft)" : "bg-(--terracotta-soft)",
-                      ]}
-                    >
-                      <div
-                        class:list={[
-                          "w-full overflow-hidden border border-white/60 bg-white shadow-lg",
-                          product.phone ? "max-w-60 rounded-3xl" : "max-w-xl rounded-2xl",
-                        ]}
-                      >
-                        <img
-                          src={`${base}/images/${product.image}`}
-                          alt={product.alt}
-                          class="block w-full"
-                          loading="lazy"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              );
-            })
-          }
-        </div>
-      </section>
-
-      <!-- Experience -->
-      <section class="border-t border-(--border)">
-        <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-24">
-          <div class="grid gap-16 lg:grid-cols-2 lg:gap-24">
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--terracotta)">
-                Experience
-              </p>
-
-              <h2
-                class="mt-4 max-w-md text-4xl font-medium leading-tight tracking-[-0.035em] sm:text-5xl"
-              >
-                From data to
-                <span class="font-display font-normal italic"> frontend.</span>
-              </h2>
-
-              <p class="mt-6 max-w-md text-base leading-7 text-(--muted)">
-                I've worked across data engineering, ETL, and frontend development, giving me a
-                broader understanding of the systems behind the UI.
-              </p>
-            </div>
-
-            <div class="divide-y divide-(--border) border-y border-(--border)">
-              {
-                jobs.map(([company, role, years]) => (
-                  <article class="grid grid-cols-[1fr_auto] gap-6 py-7">
-                    <div>
-                      <h3 class="text-lg font-semibold">{company}</h3>
-                      <p class="mt-1 text-sm text-(--muted)">{role}</p>
-                    </div>
-                    <p class="text-sm text-(--muted)">{years}</p>
-                  </article>
-                ))
-              }
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- What I Bring -->
-      <section class="border-t border-(--border)">
-        <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-24">
-          <div class="max-w-2xl">
-            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--terracotta)">
-              What I bring
-            </p>
-
-            <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.035em] sm:text-5xl">
-              More than just
-              <span class="font-display font-normal italic"> the UI.</span>
-            </h2>
-          </div>
-
-          <div
-            class="mt-16 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-(--border) bg-(--border) md:grid-cols-3"
-          >
-            <article class="bg-(--background) p-8 lg:p-10">
-              <span class="text-sm font-semibold text-(--sage)">01</span>
-
-              <h3 class="mt-12 text-xl font-semibold tracking-tight">Frontend engineering</h3>
-
-              <p class="mt-4 text-sm leading-6 text-(--muted)">
-                Building scalable React applications, reusable UI systems, data-heavy interfaces,
-                and thoughtful user experiences.
-              </p>
-            </article>
-
-            <article class="bg-(--background) p-8 lg:p-10">
-              <span class="text-sm font-semibold text-(--terracotta)">02</span>
-
-              <h3 class="mt-12 text-xl font-semibold tracking-tight">Product ownership</h3>
-
-              <p class="mt-4 text-sm leading-6 text-(--muted)">
-                Comfortable taking an idea from requirements and architecture through
-                implementation, iteration, and production.
-              </p>
-            </article>
-
-            <article class="bg-(--background) p-8 lg:p-10">
-              <span class="text-sm font-semibold text-(--sage)">03</span>
-
-              <h3 class="mt-12 text-xl font-semibold tracking-tight">Data foundation</h3>
-
-              <p class="mt-4 text-sm leading-6 text-(--muted)">
-                Earlier experience with ETL, data warehousing, SQL, and BI gives me a strong
-                understanding of the systems behind the interface.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- About -->
-      <section id="about" class="border-t border-(--border)">
-        <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-24">
-          <div class="grid gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--terracotta)">
-                About
-              </p>
-
-              <h2
-                class="mt-4 max-w-md text-4xl font-medium leading-tight tracking-[-0.035em] sm:text-5xl"
-              >
-                I like building
-                <span class="font-display font-normal italic"> useful things.</span>
-              </h2>
-            </div>
-
-            <div class="max-w-2xl">
-              <p class="text-xl leading-8 tracking-[-0.015em] sm:text-2xl sm:leading-9">
-                I'm a frontend engineer who enjoys turning ideas into products that are useful,
-                well-designed, and solid underneath.
-              </p>
-
-              <p class="mt-8 text-base leading-7 text-(--muted)">
-                I started my career working with data, ETL, and databases before moving into
-                frontend engineering. That background still shapes how I approach software — I care
-                about what's happening behind the interface as much as what the user sees.
-              </p>
-
-              <p class="mt-6 text-base leading-7 text-(--muted)">
-                I enjoy building products independently, figuring out the architecture, and taking
-                an idea all the way to production.
-              </p>
-
-              <div class="mt-10 flex flex-wrap gap-2">
-                {
-                  ["React", "TypeScript", "GraphQL", "SQL", "ETL", "Product Engineering"].map(
-                    (item) => (
-                      <span class="rounded-full border border-(--border) px-4 py-2 text-xs font-medium">
-                        {item}
-                      </span>
-                    )
-                  )
-                }
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact -->
-      <section id="contact" class="border-t border-(--border)">
-        <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-24">
-          <div class="rounded-3xl bg-(--sage-soft) px-8 py-16 sm:px-12 lg:px-16 lg:py-20">
-            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--terracotta)">
-              Get in touch
-            </p>
-
-            <div class="mt-6 flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
-              <div>
-                <h2
-                  class="max-w-2xl text-4xl font-medium leading-tight tracking-[-0.035em] sm:text-5xl lg:text-6xl"
-                >
-                  Let's build something
-                  <span class="font-display font-normal italic"> useful.</span>
-                </h2>
-
-                <p class="mt-6 max-w-xl text-base leading-7 text-(--muted)">
-                  I'm always open to interesting products, engineering problems, and conversations
-                  about building better software.
-                </p>
-              </div>
-
-              <a
-                href="mailto:mayanksolan@gmail.com"
-                class="inline-flex shrink-0 items-center justify-center rounded-full bg-(--foreground) px-7 py-3.5 text-sm font-semibold text-(--background) transition-transform hover:-translate-y-0.5"
-              >
-                Email me →
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Footer -->
-      <footer class="border-t border-(--border)">
-        <div
-          class="mx-auto flex max-w-6xl flex-col gap-5 px-6 py-8 text-sm sm:flex-row sm:items-center sm:justify-between lg:px-8"
+        <a
+          href={`mailto:${email}`}
+          class="inline-flex min-h-14 w-fit items-center rounded-lg bg-[#14244d] px-6 text-lg font-semibold text-white transition-colors hover:bg-[#0f1c3f] focus-visible:outline-(--on-accent)!"
         >
-          <p class="font-semibold">Mayank Solan</p>
-
-          <div class="flex gap-6 text-(--muted)">
-            <a
-              href="https://github.com/mayanksolan"
-              target="_blank"
-              rel="noreferrer"
-              class="transition-colors hover:text-(--foreground)"
-            >
-              GitHub
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/mayanksolan4/"
-              target="_blank"
-              rel="noreferrer"
-              class="transition-colors hover:text-(--foreground)"
-            >
-              LinkedIn
-            </a>
-
-            <a
-              href="mailto:mayanksolan@gmail.com"
-              class="transition-colors hover:text-(--foreground)"
-            >
-              Email
-            </a>
-          </div>
-
-          <p class="text-(--muted)">© 2026 Mayank Solan</p>
-        </div>
-      </footer>
-    </main>
-  </div></Layout
->
+          {email}
+        </a>
+      </div>
+    </section>
+  </main>
+</Layout>

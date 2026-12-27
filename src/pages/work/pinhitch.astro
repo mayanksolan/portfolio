@@ -3,32 +3,12 @@ import Layout from "../../layouts/Layout.astro";
 ---
 
 <Layout title="Pinhitch — Mayank Solan">
-  <header class="border-b border-[var(--border)]">
-    <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 lg:px-8">
-      <a href={import.meta.env.BASE_URL} class="text-sm font-semibold tracking-tight"
-        >Mayank Solan</a
-      >
-      <a
-        href={`${import.meta.env.BASE_URL}/#work`}
-        class="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
-      >
-        ← Back to work
-      </a>
-    </nav>
-  </header>
-
   <main>
     <!-- Hero -->
-    <section class="mx-auto max-w-6xl px-6 pb-16 pt-20 lg:px-8 lg:pb-20 lg:pt-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 pb-16 pt-20 lg:pb-20 lg:pt-28">
       <div class="grid gap-12 lg:grid-cols-[1fr_0.38fr] lg:items-end lg:gap-20">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Product / Case study
-          </p>
-
-          <h1
-            class="mt-5 text-6xl font-medium leading-[0.95] tracking-[-0.05em] sm:text-7xl lg:text-[7rem]"
-          >
+          <h1 class="text-6xl font-semibold leading-[0.95] tracking-[-0.04em] sm:text-7xl">
             Pinhitch
           </h1>
 
@@ -60,15 +40,13 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Product visual -->
-    <section class="mx-auto max-w-6xl px-6 lg:px-8">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8">
       <figure
-        class="overflow-hidden rounded-[2rem] border border-[var(--border)] bg-[var(--sage-soft)] p-3 sm:p-5"
+        class="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--wash)] p-3 sm:p-5"
       >
-        <div
-          class="overflow-hidden rounded-[1.25rem] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.08)]"
-        >
+        <div class="overflow-hidden rounded-lg bg-white shadow-[0_20px_60px_rgba(0,0,0,0.08)]">
           <img
-            src={`${import.meta.env.BASE_URL}/images/pinhitch-preview.png`}
+            src={`${import.meta.env.BASE_URL}/images/pinhitch-preview.jpg`}
             alt="Pinhitch map interface showing local problems and community activity"
             class="block w-full"
           />
@@ -78,16 +56,11 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- The idea -->
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
       <div class="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            The idea
-          </p>
-          <h2
-            class="mt-4 max-w-lg text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
-          >
-            Local problems are easier to solve <span class="font-display italic">together.</span>
+          <h2 class="max-w-lg text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            Local problems are easier to solve together.
           </h2>
         </div>
 
@@ -106,23 +79,19 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- What I built -->
-    <section class="border-y border-[var(--border)] bg-[var(--sage-soft)]">
-      <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="border-y border-[var(--border)] bg-[var(--wash)]">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
         <div class="max-w-2xl">
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            What I built
-          </p>
-          <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">
-            A community product built around <span class="font-display italic">place.</span>
+          <h2 class="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            A community product built around place.
           </h2>
         </div>
 
         <div class="mt-14 grid gap-5 md:grid-cols-3">
           <article
-            class="rounded-3xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
           >
-            <span class="text-sm font-semibold text-[var(--sage)]">01</span>
-            <h3 class="mt-16 text-xl font-semibold tracking-tight">Map-first discovery</h3>
+            <h3 class="text-xl font-semibold tracking-tight">Map-first discovery</h3>
             <p class="mt-4 text-sm leading-6 text-[var(--muted)]">
               An interactive map for nearby problem discovery, categories, place search,
               geolocation, and map-linked state.
@@ -130,10 +99,9 @@ import Layout from "../../layouts/Layout.astro";
           </article>
 
           <article
-            class="rounded-3xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
           >
-            <span class="text-sm font-semibold text-[var(--terracotta)]">02</span>
-            <h3 class="mt-16 text-xl font-semibold tracking-tight">Realtime community</h3>
+            <h3 class="text-xl font-semibold tracking-tight">Realtime community</h3>
             <p class="mt-4 text-sm leading-6 text-[var(--muted)]">
               Supabase realtime keeps problems and community activity reflected in the interface
               without manual refreshes.
@@ -141,10 +109,9 @@ import Layout from "../../layouts/Layout.astro";
           </article>
 
           <article
-            class="rounded-3xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
           >
-            <span class="text-sm font-semibold text-[var(--sage)]">03</span>
-            <h3 class="mt-16 text-xl font-semibold tracking-tight">Resolution workflow</h3>
+            <h3 class="text-xl font-semibold tracking-tight">Resolution workflow</h3>
             <p class="mt-4 text-sm leading-6 text-[var(--muted)]">
               Problems move through structured updates such as in progress, ETA, escalated, and
               resolved, with community confirmation.
@@ -155,16 +122,11 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Engineering -->
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
       <div class="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Engineering
-          </p>
-          <h2
-            class="mt-4 max-w-lg text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
-          >
-            More than a <span class="font-display italic">frontend.</span>
+          <h2 class="max-w-lg text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            More than a frontend.
           </h2>
         </div>
 
@@ -213,15 +175,12 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Architecture visual -->
-    <section class="border-y border-[var(--border)] bg-[var(--terracotta-soft)]">
-      <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="border-y border-[var(--border)] bg-[var(--wash)]">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
         <div class="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-20">
           <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-              Architecture
-            </p>
-            <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">
-              Keeping the UI separate from the <span class="font-display italic">data layer.</span>
+            <h2 class="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+              Keeping the UI separate from the data layer.
             </h2>
             <p class="mt-6 max-w-lg text-base leading-7 text-[var(--muted)]">
               Database access lives in domain-level query modules instead of being scattered through
@@ -231,15 +190,13 @@ import Layout from "../../layouts/Layout.astro";
           </div>
 
           <div
-            class="rounded-3xl border border-white/70 bg-[var(--background)] p-6 shadow-[0_18px_50px_rgba(0,0,0,0.06)] sm:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-6 shadow-[0_18px_50px_rgba(0,0,0,0.06)] sm:p-8"
           >
-            <div class="rounded-2xl border border-[var(--border)] p-5">
-              <p class="text-xs uppercase tracking-[0.16em] text-[var(--muted)]">
-                Application flow
-              </p>
+            <div class="rounded-lg border border-[var(--border)] p-5">
+              <p class="text-sm text-[var(--muted)]">Application flow</p>
 
               <div class="mt-7 space-y-3 text-sm">
-                <div class="rounded-xl bg-[var(--sage-soft)] px-4 py-3 font-semibold">
+                <div class="rounded-xl bg-[var(--wash)] px-4 py-3 font-semibold">
                   React components
                 </div>
                 <div class="text-center text-[var(--muted)]">↓</div>
@@ -251,7 +208,7 @@ import Layout from "../../layouts/Layout.astro";
                   Query / mutation modules
                 </div>
                 <div class="text-center text-[var(--muted)]">↓</div>
-                <div class="rounded-xl bg-[var(--terracotta-soft)] px-4 py-3 font-semibold">
+                <div class="rounded-xl bg-[var(--wash)] px-4 py-3 font-semibold">
                   Supabase / Postgres / PostGIS
                 </div>
               </div>
@@ -262,14 +219,10 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Reflection -->
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
       <div class="max-w-3xl">
-        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-          Reflection
-        </p>
-        <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">
-          Building the product was only part of the <span class="font-display italic">problem.</span
-          >
+        <h2 class="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+          Building the product was only part of the problem.
         </h2>
 
         <div class="mt-8 space-y-6 text-base leading-7 text-[var(--muted)]">
@@ -289,20 +242,17 @@ import Layout from "../../layouts/Layout.astro";
     <!-- Footer CTA -->
     <section class="border-t border-[var(--border)]">
       <div
-        class="mx-auto flex max-w-6xl flex-col gap-8 px-6 py-16 sm:flex-row sm:items-center sm:justify-between lg:px-8 lg:py-20"
+        class="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 py-16 sm:flex-row sm:items-center sm:justify-between lg:py-20"
       >
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Next project
-          </p>
-          <h2 class="mt-3 text-3xl font-medium tracking-[-0.03em]">See ReflectMe.</h2>
+          <h2 class="text-3xl font-medium tracking-[-0.03em]">See ReflectMe.</h2>
         </div>
 
         <a
           href={`${import.meta.env.BASE_URL}/work/reflectme`}
-          class="inline-flex w-fit rounded-full bg-[var(--foreground)] px-6 py-3 text-sm font-semibold text-[var(--background)] transition-transform hover:-translate-y-0.5"
+          class="inline-flex w-fit rounded-lg bg-[var(--accent)] px-5 sm:px-8 py-3 text-sm font-semibold text-[var(--on-accent)] transition-transform hover:-translate-y-0.5"
         >
-          ReflectMe →
+          Read the ReflectMe case study
         </a>
       </div>
     </section>

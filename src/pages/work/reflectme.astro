@@ -3,31 +3,11 @@ import Layout from "../../layouts/Layout.astro";
 ---
 
 <Layout title="ReflectMe — Mayank Solan">
-  <header class="border-b border-[var(--border)]">
-    <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 lg:px-8">
-      <a href={import.meta.env.BASE_URL} class="text-sm font-semibold tracking-tight"
-        >Mayank Solan</a
-      >
-      <a
-        href={`${import.meta.env.BASE_URL}/#work`}
-        class="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
-      >
-        ← Back to work
-      </a>
-    </nav>
-  </header>
-
   <main>
     <!-- Hero -->
-    <section class="mx-auto max-w-6xl px-6 pb-20 pt-24 lg:px-8 lg:pb-24 lg:pt-32">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 pb-20 pt-24 lg:pb-24 lg:pt-32">
       <div>
-        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-          Product / Case study
-        </p>
-
-        <h1
-          class="mt-5 text-6xl font-medium leading-[0.95] tracking-[-0.05em] sm:text-7xl lg:text-[7rem]"
-        >
+        <h1 class="text-6xl font-semibold leading-[0.95] tracking-[-0.04em] sm:text-7xl">
           ReflectMe
         </h1>
 
@@ -60,13 +40,11 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Product visual -->
-    <section class="mx-auto max-w-6xl px-6 lg:px-8">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8">
       <figure
-        class="overflow-hidden rounded-[2rem] border border-[var(--border)] bg-[var(--sage-soft)] p-3 sm:p-5"
+        class="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--wash)] p-3 sm:p-5"
       >
-        <div
-          class="overflow-hidden rounded-[1.25rem] bg-white shadow-[0_20px_60px_rgba(0,0,0,0.08)]"
-        >
+        <div class="overflow-hidden rounded-lg bg-white shadow-[0_20px_60px_rgba(0,0,0,0.08)]">
           <img
             src={`${import.meta.env.BASE_URL}/images/reflectme-preview.png`}
             alt="ReflectMe profile and feedback dashboard"
@@ -78,18 +56,11 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- The idea -->
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
       <div class="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            The idea
-          </p>
-          <h2
-            class="mt-4 max-w-lg text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
-          >
-            The gap between who you think you are and who others <span class="font-display italic"
-              >experience.</span
-            >
+          <h2 class="max-w-lg text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            The gap between who you think you are and who others experience.
           </h2>
         </div>
 
@@ -108,23 +79,19 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Product principles -->
-    <section class="border-y border-[var(--border)] bg-[var(--sage-soft)]">
-      <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="border-y border-[var(--border)] bg-[var(--wash)]">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
         <div class="max-w-2xl">
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Product thinking
-          </p>
-          <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">
-            Designing for <span class="font-display italic">honesty</span> without making it uncomfortable.
+          <h2 class="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            Designing for honesty without making it uncomfortable.
           </h2>
         </div>
 
         <div class="mt-14 grid gap-5 md:grid-cols-3">
           <article
-            class="min-h-[19rem] rounded-3xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
           >
-            <span class="text-sm font-semibold text-[var(--sage)]">01</span>
-            <h3 class="mt-16 text-xl font-semibold tracking-tight">Privacy by default</h3>
+            <h3 class="text-xl font-semibold tracking-tight">Privacy by default</h3>
             <p class="mt-4 text-sm leading-6 text-[var(--muted)]">
               The person receiving feedback controls what is public and what remains private. There
               are no surprise public reveals.
@@ -132,10 +99,9 @@ import Layout from "../../layouts/Layout.astro";
           </article>
 
           <article
-            class="min-h-[19rem] rounded-3xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
           >
-            <span class="text-sm font-semibold text-[var(--terracotta)]">02</span>
-            <h3 class="mt-16 text-xl font-semibold tracking-tight">Quiet by design</h3>
+            <h3 class="text-xl font-semibold tracking-tight">Quiet by design</h3>
             <p class="mt-4 text-sm leading-6 text-[var(--muted)]">
               The experience is intentionally reflective rather than noisy, gamified, or built
               around conventional social-media behaviour.
@@ -143,10 +109,9 @@ import Layout from "../../layouts/Layout.astro";
           </article>
 
           <article
-            class="min-h-[19rem] rounded-3xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
+            class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-7 lg:p-8"
           >
-            <span class="text-sm font-semibold text-[var(--sage)]">03</span>
-            <h3 class="mt-16 text-xl font-semibold tracking-tight">Useful reflection</h3>
+            <h3 class="text-xl font-semibold tracking-tight">Useful reflection</h3>
             <p class="mt-4 text-sm leading-6 text-[var(--muted)]">
               Feedback is structured into an experience that helps users spot patterns rather than
               simply accumulate comments.
@@ -157,16 +122,11 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- What I built -->
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
       <div class="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            What I built
-          </p>
-          <h2
-            class="mt-4 max-w-lg text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
-          >
-            From a simple feedback form to a <span class="font-display italic">product.</span>
+          <h2 class="max-w-lg text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            From a simple feedback form to a product.
           </h2>
         </div>
 
@@ -209,17 +169,14 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Engineering -->
-    <section class="border-y border-[var(--border)] bg-[var(--terracotta-soft)]">
-      <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="border-y border-[var(--border)] bg-[var(--wash)]">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
         <div class="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
           <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-              Engineering
-            </p>
             <h2
-              class="mt-4 max-w-lg text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
+              class="max-w-lg text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl"
             >
-              Building trust into the <span class="font-display italic">system.</span>
+              Building trust into the system.
             </h2>
             <p class="mt-6 max-w-lg text-base leading-7 text-[var(--muted)]">
               For a product dealing with personal feedback, the engineering decisions are closely
@@ -269,28 +226,21 @@ import Layout from "../../layouts/Layout.astro";
     </section>
 
     <!-- Architecture -->
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+    <section class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
       <div class="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-20">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Architecture
-          </p>
-          <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">
-            A small product with a <span class="font-display italic">real</span> system behind it.
+          <h2 class="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            A small product with a real system behind it.
           </h2>
         </div>
 
-        <div class="rounded-3xl border border-[var(--border)] bg-[var(--sage-soft)] p-6 sm:p-8">
-          <div class="rounded-2xl border border-[var(--border)] bg-[var(--background)] p-5">
-            <p class="text-xs uppercase tracking-[0.16em] text-[var(--muted)]">Application flow</p>
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--wash)] p-6 sm:p-8">
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-5">
+            <p class="text-sm text-[var(--muted)]">Application flow</p>
 
             <div class="mt-7 space-y-3 text-sm">
-              <div class="rounded-2xl border border-[var(--border)] p-5">
-                <p
-                  class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]"
-                >
-                  01 / UI
-                </p>
+              <div class="rounded-lg border border-[var(--border)] p-5">
+                <p class="text-sm text-[var(--muted)]">UI</p>
                 <p class="mt-2 font-semibold">React components</p>
                 <p class="mt-1 text-xs leading-5 text-[var(--muted)]">
                   Profiles · feedback · reflections · dashboard
@@ -299,12 +249,8 @@ import Layout from "../../layouts/Layout.astro";
 
               <div class="pl-6 text-[var(--muted)]">↓</div>
 
-              <div class="rounded-2xl bg-[var(--terracotta-soft)] p-5">
-                <p
-                  class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]"
-                >
-                  02 / Application
-                </p>
+              <div class="rounded-lg bg-[var(--wash)] p-5">
+                <p class="text-sm text-[var(--muted)]">Application</p>
                 <p class="mt-2 font-semibold">Hooks + data operations</p>
                 <p class="mt-1 text-xs leading-5 text-[var(--muted)]">
                   Feedback flows · visibility · profile state
@@ -313,12 +259,8 @@ import Layout from "../../layouts/Layout.astro";
 
               <div class="pl-6 text-[var(--muted)]">↓</div>
 
-              <div class="rounded-2xl bg-[var(--sage-soft)] p-5">
-                <p
-                  class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]"
-                >
-                  03 / Platform
-                </p>
+              <div class="rounded-lg bg-[var(--wash)] p-5">
+                <p class="text-sm text-[var(--muted)]">Platform</p>
                 <p class="mt-2 font-semibold">Supabase</p>
                 <p class="mt-1 text-xs leading-5 text-[var(--muted)]">
                   Auth · PostgreSQL · persistence
@@ -326,11 +268,11 @@ import Layout from "../../layouts/Layout.astro";
               </div>
 
               <div class="grid gap-3 pt-1 sm:grid-cols-2">
-                <div class="rounded-2xl border border-[var(--border)] p-4">
+                <div class="rounded-lg border border-[var(--border)] p-4">
                   <p class="text-xs font-semibold">Groq</p>
                   <p class="mt-1 text-xs text-[var(--muted)]">AI-generated summaries</p>
                 </div>
-                <div class="rounded-2xl border border-[var(--border)] p-4">
+                <div class="rounded-lg border border-[var(--border)] p-4">
                   <p class="text-xs font-semibold">Vercel</p>
                   <p class="mt-1 text-xs text-[var(--muted)]">Deployment + delivery</p>
                 </div>
@@ -343,13 +285,10 @@ import Layout from "../../layouts/Layout.astro";
 
     <!-- Reflection -->
     <section class="border-t border-[var(--border)]">
-      <div class="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 py-20 lg:py-28">
         <div class="max-w-3xl">
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Reflection
-          </p>
-          <h2 class="mt-4 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">
-            The hardest part wasn't collecting <span class="font-display italic">feedback.</span>
+          <h2 class="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+            The hardest part wasn't collecting feedback.
           </h2>
 
           <div class="mt-8 space-y-6 text-base leading-7 text-[var(--muted)]">
@@ -370,20 +309,17 @@ import Layout from "../../layouts/Layout.astro";
     <!-- CTA -->
     <section class="border-t border-[var(--border)]">
       <div
-        class="mx-auto flex max-w-6xl flex-col gap-8 px-6 py-16 sm:flex-row sm:items-center sm:justify-between lg:px-8 lg:py-20"
+        class="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 py-16 sm:flex-row sm:items-center sm:justify-between lg:py-20"
       >
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--terracotta)]">
-            Live product
-          </p>
-          <h2 class="mt-3 text-3xl font-medium tracking-[-0.03em]">Explore Pinhitch.</h2>
+          <h2 class="text-3xl font-medium tracking-[-0.03em]">Explore Pinhitch.</h2>
         </div>
 
         <a
           href={`${import.meta.env.BASE_URL}/work/pinhitch`}
-          class="inline-flex w-fit rounded-full bg-[var(--foreground)] px-6 py-3 text-sm font-semibold text-[var(--background)] transition-transform hover:-translate-y-0.5"
+          class="inline-flex w-fit rounded-lg bg-[var(--accent)] px-5 sm:px-8 py-3 text-sm font-semibold text-[var(--on-accent)] transition-transform hover:-translate-y-0.5"
         >
-          View Pinhitch →
+          Read the Pinhitch case study
         </a>
       </div>
     </section>
