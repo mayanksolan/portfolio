@@ -1,5 +1,55 @@
 ---
 import Layout from "../layouts/Layout.astro";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+const products = [
+  {
+    name: "Clutchwork",
+    text: "An app for adult fans of building bricks to photograph their builds day by day, track their sets, find each other on a map and chat.",
+    tech: ["React", "TypeScript", "Supabase", "Cloudflare"],
+    image: "clutchwork-preview.jpg",
+    alt: "Clutchwork home page with a colourful brick house",
+    href: "https://clutchwork.app",
+    link: "Visit Clutchwork ↗",
+  },
+  {
+    name: "Pinhitch",
+    text: "A neighbourhood map where people share local problems, interests and meetups, with live updates.",
+    tech: ["React", "TypeScript", "Astro", "Supabase", "PostGIS", "MapLibre"],
+    image: "pinhitch-preview.png",
+    alt: "Pinhitch map of a neighbourhood",
+    href: `${base}/work/pinhitch`,
+    link: "View case study →",
+  },
+  {
+    name: "ReflectMe",
+    text: "A feedback and reflection platform that helps people collect meaningful feedback and turn it into actionable insights.",
+    tech: ["React", "Supabase", "PostgreSQL", "Groq", "Resend"],
+    image: "reflectme-preview.png",
+    alt: "ReflectMe feedback and reflection platform",
+    href: `${base}/work/reflectme`,
+    link: "View case study →",
+  },
+  {
+    name: "Next Meal",
+    text: "An app that keeps a family's dishes and meals on every phone and suggests what to cook next. It works by touch and by voice, in English, Hindi and Hinglish.",
+    tech: ["React", "Firebase"],
+    image: "next-meal-preview.jpg",
+    alt: "Next Meal on a phone",
+    phone: true,
+    href: "https://mayanksolan.github.io/next-meal/",
+    link: "Visit Next Meal ↗",
+  },
+];
+
+const jobs = [
+  ["Hatica", "Software Engineer", "2022 — 2026"],
+  ["GiveIndia", "Frontend Developer", "2020 — 2022"],
+  ["Accenture", "Senior ETL Developer, then Team Lead", "2014 — 2019"],
+  ["Birlasoft", "Senior ETL Developer", "2011 — 2014"],
+  ["Wipro", "ETL Developer", "2009 — 2011"],
+];
 ---
 
 <Layout title="Mayank Solan — Senior Product Engineer">
@@ -54,11 +104,11 @@ import Layout from "../layouts/Layout.astro";
             class="mt-10 flex flex-col justify-between gap-8 border-t bg-(--border) pt-8 sm:flex-row sm:items-end px-6 py-4 sm:px-8 sm:py-5"
           >
             <p class="max-w-xl text-base leading-7 text-(--muted) sm:text-lg">
-              Frontend-focused, product-minded, with a foundation in data engineering, SQL, and
-              databases.
+              Six years building React apps and dashboards, after ten in data warehousing, ETL and
+              SQL. Available for remote contract, freelance and full-time work.
             </p>
 
-            <div class="flex shrink-0 gap-3">
+            <div class="flex shrink-0 flex-wrap gap-3">
               <a
                 href="#work"
                 class="rounded-full bg-(--foreground) px-6 py-3 text-sm font-semibold text-(--background) transition-transform hover:-translate-y-0.5"
@@ -67,7 +117,7 @@ import Layout from "../layouts/Layout.astro";
               </a>
 
               <a
-                href={`${import.meta.env.BASE_URL}/resume.pdf`}
+                href={`${base}/resume.pdf`}
                 download="Mayank-Solan-Resume.pdf"
                 class="rounded-full border bg-(--border) px-6 py-3 text-sm font-semibold transition-colors hover:bg-(--sage-soft)"
               >
@@ -89,25 +139,25 @@ import Layout from "../layouts/Layout.astro";
       <section class="border-y bg-(--border)">
         <div class="mx-auto grid max-w-6xl grid-cols-2 px-6 lg:grid-cols-4 lg:px-8">
           <div class="border-r bg-(--border) py-8 pr-6">
-            <p class="text-3xl font-semibold tracking-tight">6+</p>
+            <p class="text-3xl font-semibold tracking-tight">6</p>
             <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Years frontend</p>
           </div>
 
           <div class="border-r-0 py-8 pl-6 lg:border-r lg:pl-6">
-            <p class="text-3xl font-semibold tracking-tight">17+</p>
+            <p class="text-3xl font-semibold tracking-tight">16+</p>
             <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Years engineering</p>
           </div>
 
           <div class="hidden border-r bg-(--border) py-8 pl-6 lg:block">
-            <p class="text-3xl font-semibold tracking-tight">2</p>
+            <p class="text-3xl font-semibold tracking-tight">4</p>
             <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">
               Independent products
             </p>
           </div>
 
           <div class="hidden py-8 pl-6 lg:block">
-            <p class="text-3xl font-semibold tracking-tight">SQL</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Data foundation</p>
+            <p class="text-3xl font-semibold tracking-tight">10</p>
+            <p class="mt-1 text-xs uppercase tracking-[0.15em] text-(--muted)">Years in data</p>
           </div>
         </div>
       </section>
@@ -127,129 +177,85 @@ import Layout from "../layouts/Layout.astro";
           </h2>
         </div>
 
-        <!-- Pinhitch -->
-        <article
-          class="group cursor-pointer overflow-hidden rounded-3xl bg-(--sage-soft) transition-transform duration-500 hover:-translate-y-1"
-          data-project-link="/work/pinhitch"
-          tabindex="0"
-          role="link"
-          aria-label="View Pinhitch case study"
-        >
-          <div class="grid lg:grid-cols-2">
-            <div class="flex flex-col justify-between p-8 sm:p-12 lg:p-16">
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--muted)">
-                  01 / Product
-                </p>
-
-                <h3 class="mt-6 text-4xl font-semibold tracking-[-0.03em]">Pinhitch</h3>
-
-                <p class="mt-5 max-w-lg text-base leading-7 text-(--muted)">
-                  A hyperlocal community platform built around maps, realtime interactions, and
-                  local problem solving.
-                </p>
-              </div>
-
-              <div class="mt-12">
-                <div class="flex flex-wrap gap-2">
-                  {
-                    ["React", "TypeScript", "Astro", "Supabase", "PostGIS", "MapLibre"].map(
-                      (tech) => (
-                        <span class="rounded-full bg-white/60 px-3 py-1.5 text-xs font-medium">
-                          {tech}
-                        </span>
-                      )
-                    )
-                  }
-                </div>
-
-                <a
-                  href={`${import.meta.env.BASE_URL}/work/pinhitch`}
-                  class="mt-8 inline-flex text-sm font-semibold underline decoration-(--sage) decoration-2 underline-offset-4"
+        <div class="grid gap-8">
+          {
+            products.map((product, i) => {
+              const flip = i % 2 === 1;
+              const external = product.href.startsWith("https://");
+              return (
+                <article
+                  class:list={[
+                    "relative overflow-hidden rounded-3xl transition-transform duration-500 focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-(--foreground) hover:-translate-y-1",
+                    flip ? "bg-(--terracotta-soft)" : "bg-(--sage-soft)",
+                  ]}
                 >
-                  View case study →
-                </a>
-              </div>
-            </div>
+                  <div class="grid lg:grid-cols-2">
+                    <div
+                      class:list={[
+                        "flex flex-col justify-between p-8 sm:p-12 lg:p-16",
+                        flip && "lg:order-2",
+                      ]}
+                    >
+                      <div>
+                        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--muted)">
+                          0{i + 1} / Product
+                        </p>
+                        <h3 class="mt-6 text-4xl font-semibold tracking-[-0.03em]">
+                          {product.name}
+                        </h3>
+                        <p class="mt-5 max-w-lg text-base leading-7 text-(--muted)">
+                          {product.text}
+                        </p>
+                      </div>
 
-            <div class="flex min-h-105 items-center justify-center bg-(--terracotta-soft) p-8">
-              <div
-                class="w-full max-w-xl overflow-hidden rounded-2xl border border-white/60 bg-white shadow-lg"
-              >
-                <img
-                  src={`${import.meta.env.BASE_URL}/images/pinhitch-preview.png`}
-                  alt="Pinhitch hyperlocal community platform"
-                  class="block w-full"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-          </div>
+                      <div class="mt-12">
+                        <div class="flex flex-wrap gap-2">
+                          {product.tech.map((tech) => (
+                            <span class="rounded-full bg-white/60 px-3 py-1.5 text-xs font-medium">
+                              {tech}
+                            </span>
+                          ))}
+                        </div>
+                        <a
+                          href={product.href}
+                          target={external ? "_blank" : undefined}
+                          rel={external ? "noreferrer" : undefined}
+                          class:list={[
+                            "mt-8 inline-flex text-sm font-semibold underline decoration-2 underline-offset-4 outline-none after:absolute after:inset-0",
+                            flip ? "decoration-(--terracotta)" : "decoration-(--sage)",
+                          ]}
+                        >
+                          {product.link}
+                        </a>
+                      </div>
+                    </div>
 
-          <!-- ReflectMe -->
-          <article
-            class="group mt-8 cursor-pointer overflow-hidden rounded-3xl bg-(--terracotta-soft) transition-transform duration-500 hover:-translate-y-1"
-            data-project-link="/work/reflectme"
-            tabindex="0"
-            role="link"
-            aria-label="View ReflectMe case study"
-          >
-            <div class="grid lg:grid-cols-2">
-              <div
-                class="order-2 flex min-h-105 items-center justify-center bg-(--sage-soft) p-8 lg:order-1"
-              >
-                <div
-                  class="order-2 flex min-h-105 items-center justify-center bg-(--sage-soft) p-8 lg:order-1"
-                >
-                  <div
-                    class="w-full max-w-xl overflow-hidden rounded-2xl border border-white/60 bg-white shadow-lg"
-                  >
-                    <img
-                      src={`${import.meta.env.BASE_URL}/images/reflectme-preview.png`}
-                      alt="ReflectMe feedback and reflection platform"
-                      class="block w-full"
-                      loading="lazy"
-                    />
+                    <div
+                      class:list={[
+                        "flex items-center justify-center p-8 lg:min-h-105",
+                        flip ? "bg-(--sage-soft)" : "bg-(--terracotta-soft)",
+                      ]}
+                    >
+                      <div
+                        class:list={[
+                          "w-full overflow-hidden border border-white/60 bg-white shadow-lg",
+                          product.phone ? "max-w-60 rounded-3xl" : "max-w-xl rounded-2xl",
+                        ]}
+                      >
+                        <img
+                          src={`${base}/images/${product.image}`}
+                          alt={product.alt}
+                          class="block w-full"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </div>
-
-              <div class="order-1 flex flex-col justify-between p-8 sm:p-12 lg:order-2 lg:p-16">
-                <div>
-                  <p class="text-xs font-semibold uppercase tracking-[0.18em] text-(--muted)">
-                    02 / Product
-                  </p>
-
-                  <h3 class="mt-6 text-4xl font-semibold tracking-[-0.03em]">ReflectMe</h3>
-
-                  <p class="mt-5 max-w-lg text-base leading-7 text-(--muted)">
-                    A feedback and reflection platform that helps people collect meaningful feedback
-                    and turn it into actionable insights.
-                  </p>
-                </div>
-
-                <div class="mt-12">
-                  <div class="flex flex-wrap gap-2">
-                    {
-                      ["React", "Supabase", "PostgreSQL", "Groq", "Resend"].map((tech) => (
-                        <span class="rounded-full bg-white/60 px-3 py-1.5 text-xs font-medium">
-                          {tech}
-                        </span>
-                      ))
-                    }
-                  </div>
-
-                  <a
-                    href={`${import.meta.env.BASE_URL}/work/reflectme`}
-                    class="mt-8 inline-flex text-sm font-semibold underline decoration-(--terracotta) decoration-2 underline-offset-4"
-                  >
-                    View case study →
-                  </a>
-                </div>
-              </div>
-            </div>
-          </article>
-        </article>
+                </article>
+              );
+            })
+          }
+        </div>
       </section>
 
       <!-- Experience -->
@@ -275,32 +281,17 @@ import Layout from "../layouts/Layout.astro";
             </div>
 
             <div class="divide-y divide-(--border) border-y border-(--border)">
-              <article class="grid grid-cols-[1fr_auto] gap-6 py-7">
-                <div>
-                  <h3 class="text-lg font-semibold">Hatica</h3>
-                  <p class="mt-1 text-sm text-(--muted)">Senior Product Engineer</p>
-                </div>
-
-                <p class="text-sm text-(--muted)">2022 — 2026</p>
-              </article>
-
-              <article class="grid grid-cols-[1fr_auto] gap-6 py-7">
-                <div>
-                  <h3 class="text-lg font-semibold">GiveIndia</h3>
-                  <p class="mt-1 text-sm text-(--muted)">Frontend / Software Engineering</p>
-                </div>
-
-                <p class="text-sm text-(--muted)">2020 — 2022</p>
-              </article>
-
-              <article class="grid grid-cols-[1fr_auto] gap-6 py-7">
-                <div>
-                  <h3 class="text-lg font-semibold">Earlier Engineering Roles</h3>
-                  <p class="mt-1 text-sm text-(--muted)">Data · ETL · SQL · Software Engineering</p>
-                </div>
-
-                <p class="text-sm text-(--muted)">2009 — 2020</p>
-              </article>
+              {
+                jobs.map(([company, role, years]) => (
+                  <article class="grid grid-cols-[1fr_auto] gap-6 py-7">
+                    <div>
+                      <h3 class="text-lg font-semibold">{company}</h3>
+                      <p class="mt-1 text-sm text-(--muted)">{role}</p>
+                    </div>
+                    <p class="text-sm text-(--muted)">{years}</p>
+                  </article>
+                ))
+              }
             </div>
           </div>
         </div>
@@ -395,11 +386,13 @@ import Layout from "../layouts/Layout.astro";
 
               <div class="mt-10 flex flex-wrap gap-2">
                 {
-                  ["React", "TypeScript", "GraphQL", "SQL", "Product Engineering"].map((item) => (
-                    <span class="rounded-full border border-(--border) px-4 py-2 text-xs font-medium">
-                      {item}
-                    </span>
-                  ))
+                  ["React", "TypeScript", "GraphQL", "SQL", "ETL", "Product Engineering"].map(
+                    (item) => (
+                      <span class="rounded-full border border-(--border) px-4 py-2 text-xs font-medium">
+                        {item}
+                      </span>
+                    )
+                  )
                 }
               </div>
             </div>
@@ -479,35 +472,5 @@ import Layout from "../layouts/Layout.astro";
         </div>
       </footer>
     </main>
-    <style is:global>
-      [data-project-link]:focus-visible {
-        outline: 2px solid var(--foreground);
-        outline-offset: 4px;
-      }
-    </style>
-
-    <script>
-      document.querySelectorAll("[data-project-link]").forEach((card) => {
-        const go = () => {
-          const href = card.getAttribute("data-project-link");
-          if (href) window.location.href = href;
-        };
-
-        card.addEventListener("click", (event) => {
-          const target = event.target;
-          if (target instanceof Element && target.closest("a")) return;
-          go();
-        });
-
-        card.addEventListener("keydown", (event) => {
-          const keyboardEvent = event as KeyboardEvent;
-
-          if (keyboardEvent.key === "Enter" || keyboardEvent.key === " ") {
-            keyboardEvent.preventDefault();
-            go();
-          }
-        });
-      });
-    </script>
   </div></Layout
 >
